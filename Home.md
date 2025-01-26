@@ -11,6 +11,6 @@ Default values:
 
 If there are any bugs or issues, let me know!
 
-# <a href="https://github.com/ImTwoPerfect/ArsenalXPCalculator/archive/refs/heads/main.zip">Download Here</a>
+# <a href="https://github.com/ImTwoPerfect/ArsenalXPCalculator/raw/refs/heads/main/ArsenalLevelCalculator.exe">Download Here</a>
 
 ![](https://i.imgur.com/89npRDg.png)
