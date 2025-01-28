@@ -10,7 +10,7 @@ Default values:
 If there are any bugs or issues, let me know!
 
 # V1.1 Release
- - Added Import feature for Average Kills & Average XP/Round
+ - Added Import feature for Average Kills & Average XP/Round (To use, just import the data from your Career Page in Arsenal)
  - Added estimations from the Calculated Level to the Compared Level
  - Easier to read results
  - More accurate
